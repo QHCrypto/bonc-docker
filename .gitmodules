@@ -1,0 +1,12 @@
+[submodule "modules/llvm-project"]
+	path = modules/llvm-project
+	url = https://github.com/QHCrypto/llvm-project.git
+[submodule "modules/klee"]
+	path = modules/klee
+	url = https://github.com/QHCrypto/klee.git
+[submodule "modules/bonc"]
+	path = modules/bonc
+	url = https://github.com/QHCrypto/bonc.git
+[submodule "modules/bonc-ui"]
+	path = modules/bonc-ui
+	url = https://github.com/QHCrypto/bonc-ui.git
