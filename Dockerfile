@@ -48,7 +48,7 @@ WORKDIR /app
 COPY ./modules/bonc-ui .
 RUN bun install && bun run build
 
-FROM oven/bun:1.3 AS bun
+FROM oven/bun:canary AS bun
 
 FROM gcc:15-bookworm AS runtime
 RUN apt-get update && \
